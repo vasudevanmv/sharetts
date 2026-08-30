@@ -1,0 +1,9 @@
+<resources>
+    <color name="background">#121212</color>
+    <color name="surface">#1E1E1E</color>
+    <color name="accent">#8AB4F8</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#AAAAAA</color>
+    <color name="highlight">#2A3A55</color>
+    <color name="ic_launcher_background">#2A3A55</color>
+</resources>

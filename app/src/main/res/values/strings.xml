@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Share TTS</string>
+    <string name="waiting_for_article">Share a link from CapyReader or your browser to begin.</string>
+    <string name="fetching">Fetching article…</string>
+    <string name="fetch_failed">Could not extract article text from this link.</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="next_paragraph">Next paragraph</string>
+    <string name="prev_paragraph">Previous paragraph</string>
+</resources>
